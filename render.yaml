@@ -8,7 +8,7 @@ services:
     autoDeployTrigger: checksPass # erst deployen, wenn die GitHub-Actions-Tests grün sind
     envVars:
       - key: VITE_API_URL
-        value: https://aurea-parfum-api.onrender.com # URL des Backends (kein Geheimnis)
+        value: https://aurea-parfum-api-mbfw.onrender.com # URL des Backends
     routes:
       - type: rewrite
         source: /*
