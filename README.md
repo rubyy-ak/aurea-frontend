@@ -2,9 +2,9 @@
 
 Vue-3-Oberfläche für **Auréa**, eine Web-App für die eigene Parfümsammlung: Flakons eintragen, Wunschliste führen und jeden Tag einen Duft bekommen, der zum Wetter passt.
 
-**Backend-Repository:** [https://github.com/rubyy-ak/aurea-backend](https://aurea-parfum-api-mbfw.onrender.com)
+**Backend-Repository:** (https://aurea-parfum-api-mbfw.onrender.com)
 
-**Live-App:** (https://aurea-parfum-3pec.onrender.com)](https://aurea-parfum-3pec.onrender.com)
+**Live-App:** (https://aurea-parfum-3pec.onrender.com)
 
 ## Aufbau
 
