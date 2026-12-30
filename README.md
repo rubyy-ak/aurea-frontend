@@ -4,7 +4,7 @@ Vue-3-Oberfläche für **Auréa**, eine Web-App für die eigene Parfümsammlung:
 
 **Backend-Repository:** [https://github.com/rubyy-ak/aurea-backend](https://aurea-parfum-api-mbfw.onrender.com)
 
-**Live-App:** [[https://aurea-parfum.onrender.com](https://aurea-parfum-3pec.onrender.com)](https://aurea-parfum-3pec.onrender.com)
+**Live-App:** (https://aurea-parfum-3pec.onrender.com)](https://aurea-parfum-3pec.onrender.com)
 
 ## Aufbau
 
